@@ -41,7 +41,7 @@ Follow these steps to run the project locally:
 
 ```bash
 # 1️⃣ Clone the repository
-git clone https://github.com/your-username/react-graph-practice.git
+git clone https://github.com/Muzamil-Fatima/React-charts
 
 # 2️⃣ Navigate to the project folder
 cd react-graph-practice

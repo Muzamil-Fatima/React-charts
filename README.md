@@ -1,16 +1,53 @@
-# React + Vite
+# 📊 React Graph Practice App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive graph visualization project built using **React** and **Recharts**.  
+You can switch between different chart types, randomize data, or enable live auto-updating graphs — all in one simple interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+✅ Multiple Chart Types:
+- Bar Chart  
+- Line Chart  
+- Area Chart  
+- Pie Chart  
+- Scatter Chart  
+- Radar Chart  
+- Combo (Bar + Line)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+✅ Live Mode — automatically updates data every 3 seconds  
+✅ Random Data Generator  
+✅ Responsive layout for all screen sizes  
+✅ Simple and clean design  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🖼️ Preview
+
+![Preview](./Preview1.PNG)
+![Preview](./Preview2.PNG)
+![Preview](./Preview3.PNG)
+![Preview](./Preview4.PNG)
+![Preview](./Preview5.PNG)
+![Preview](./Preview6.PNG)
+![Preview](./Preview7.PNG)
+
+---
+
+## ⚙️ Installation & Setup
+
+Follow these steps to run the project locally:
+
+```bash
+# 1️⃣ Clone the repository
+git clone https://github.com/your-username/react-graph-practice.git
+
+# 2️⃣ Navigate to the project folder
+cd react-graph-practice
+
+# 3️⃣ Install dependencies
+npm install
+
+# 4️⃣ Run the development server
+npm run dev
